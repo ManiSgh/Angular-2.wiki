@@ -6,6 +6,6 @@ npm install -g @angular/cli
 **Creation nouveau Projet angular:**   
 ng new my-app
 
-**L'ancer application: **
+**L'ancer application:**
 cd my-app
 ng serve --open
