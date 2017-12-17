@@ -36,3 +36,14 @@ HEROES = [<br>
   `<li *ngSwitchCase="'Vijay'">Hello Vijay</li>`<br>
   `<li *ngSwitchDefault>Bye Bye</li>`<br>
 `</ul>`<br>
+
+_**Les attribute directives:**_ <br>
+
+Ces attribute directives se charge de modifier l'apparence de l'élément porteur.<br>
+**ngStyle**: ajoute l'attribut style au code html
+
+`<div [ngStyle]="{color:'red'}">Learn Angular</div>`
+
+**ngClass**: ajoute une class au code html
+
+`<p [ngClass]="{ card: true, dark: false, flat: flat }">`
