@@ -5,7 +5,7 @@ Vous définissez la logique d'application d'un composant (ce qu'elle fait pour p
 * Chaque component a son propre cycle de vie.
 * Les components communiquent entre eux via les évènements, il n'y a pas d'interactions directes.
 
-**app.component.ts
+## app.component.ts
 
 import { Component } from '@angular/core';
 
