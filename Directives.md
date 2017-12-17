@@ -20,7 +20,7 @@ HEROES = [
 {id: 4, name:'Flash'}
 ];
 
-* *ngSwitchCase:
+* *ngSwitch:
 
 `<div [ngSwitch]="value">`<br>
   `<p *ngSwitchCase="5">Value equal 5</p>`<br>
