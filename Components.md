@@ -11,13 +11,17 @@ Exemple: **_app.component.ts_**
 
 import { Component } from '@angular/core';  //charger la classe « Component » du module @angular/core 
 
-@Component({  //un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
-
+@Component({ 
      selector: 'app-root',
      templateUrl: './app.component.html',
      styleUrls: ['./app.component.css']
-
 })
 export class AppComponent {
      title = 'app';
 }
+
+**_Plus de détails:_**
+
+import { Component } from '@angular/core';  => charger la classe « Component » du module @angular/core 
+
+@Component  => un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
