@@ -9,12 +9,14 @@ Vous définissez la logique d'application d'un composant (ce qu'elle fait pour p
 
 Exemple: **_app.component.ts_**
 
-import { Component } from '@angular/core';
+import { Component } from '@angular/core';  //charger la classe « Component » du module @angular/core 
 
-@Component({
+@Component({  //un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
+
      selector: 'app-root',
      templateUrl: './app.component.html',
      styleUrls: ['./app.component.css']
+
 })
 export class AppComponent {
      title = 'app';
