@@ -12,7 +12,7 @@ ou
 ng g c name 
 
 
-**Structure de tous les Components Angular:**
+_**Structure de tous les Components Angular:**_
 
 Exemple: test.component.ts
 
