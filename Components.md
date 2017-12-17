@@ -45,4 +45,4 @@ export Class ... => Une classe qui contrôle l'apparence et le comportement de n
 
 _**Insérer du contenu dans un Component:**_
 
-On peut insérer un contenu html dans un component child via la balise <ng-content>
+On peut insérer un contenu html dans un component child via la balise `**ng-content**`
