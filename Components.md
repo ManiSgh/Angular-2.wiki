@@ -54,7 +54,7 @@ parent-component.html
 
 child-component.html
 
-<div class="container">
-    <ng-content></ng-content>
-</div>
+`<div class="container">`
+    `<ng-content></ng-content>`
+`</div>`
 
