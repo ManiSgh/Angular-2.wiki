@@ -61,10 +61,19 @@ _**Création de notre Directive:**_<br>
 
 `import {Directive, Renderer2, ElementRef} from '@angular/core';`<br>
 `@Directive({`<br>
-`selector: '[appHighlight]'`<br>
+`selector: '[appMydirective]'`<br>
 `})`<br>
-`export class HighlightDirective {`<br>
+`export class MydirectiveDirective {`<br>
 `constructor(el: ElementRef, renderer: Renderer2) {`<br>
 `renderer.setStyle(el.nativeElement, 'color', 'red');`<br>
 `}`<br>
 `}`
+
+**app.module.ts:**<br>
+
+`import { MydirectiveDirective } from './mydirective.directive';`<br>
+
+`@NgModule({`<br>
+  `declarations: [`<br>
+    `MydirectiveDirective`<br>
+  `]`<br>
