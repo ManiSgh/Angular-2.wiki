@@ -48,9 +48,9 @@ Projection Contenu (ngContent):
 
 parent-component.html
 
-<app-my-component>
-    <p>html content here</p>
-</app-my-component>
+`<app-my-component>`
+    `<p>html content here</p>`
+`</app-my-component>`
 
 child-component.html
 
