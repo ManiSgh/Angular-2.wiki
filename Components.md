@@ -29,6 +29,6 @@ import { Component } from '@angular/core';  => charger la classe « Component »
 export Class ... => Une classe qui contrôle l'apparence et le comportement de notre Component. Cette classe est exportée pour pouvoir être utilisée par l'application.
 
 
-* Une fois notre component instancié, il ne reste plus qu'à l'utiliser directement dans notre page html
+* Une fois notre component instancié, il ne reste plus qu'à l'utiliser directement dans notre page html (ajouter la balise qui contient le nom du component)
 
 * Angular a parsé le DOM HTML et a remplacé la balise <app-root> par le contenu du template de notre @Component
