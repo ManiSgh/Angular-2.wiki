@@ -12,12 +12,12 @@ HTML.
 
 `<li *ngFor="let heroe of HEROES"> {{heroe.name}} </li>`
 
-HEROES = [
-{id: 1, name:'Superman'},
-{id: 2, name:'Batman'},
-{id: 5, name:'BatGirl'},
-{id: 3, name:'Robin'},
-{id: 4, name:'Flash'}
+HEROES = [<br>
+{id: 1, name:'Superman'},<br>
+{id: 2, name:'Batman'},<br>
+{id: 5, name:'BatGirl'},<br>
+{id: 3, name:'Robin'},<br>
+{id: 4, name:'Flash'}<br>
 ];
 
 * *ngSwitch:
