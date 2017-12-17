@@ -6,7 +6,11 @@ La logique d'application d'un composant (ce qu'elle fait pour prendre en charge 
 * Les components communiquent entre eux via les évènements, il n'y a pas d'interactions directes.
 
 **Création component:**
-ng generate component name   ou   ng g c name 
+
+ng generate component name   
+ou   
+ng g c name 
+
 
 **Structure de tous les Components Angular:**
 
