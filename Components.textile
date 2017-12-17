@@ -25,3 +25,5 @@ export class AppComponent {
 import { Component } from '@angular/core';  => charger la classe « Component » du module @angular/core 
 
 @Component  => un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
+
+export Class ... => Une classe qui contrôle l'apparence et le comportement de notre Component. Cette classe est exportée pour pouvoir être utilisée par l'application.
