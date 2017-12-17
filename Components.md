@@ -30,15 +30,8 @@ export Class ... => Une classe qui contrôle l'apparence et le comportement de n
 
 
 * Une fois notre component instancié, il ne reste plus qu'à l'utiliser directement dans notre page html:
-<!--
-<html>
- 
-<body>
  
 <app-root>Loading...</app-root>
  
-</body>
-</html>
--->
 
 * Angular a parsé le DOM HTML et a remplacé la balise <app-root> par le contenu du template de notre @Component
