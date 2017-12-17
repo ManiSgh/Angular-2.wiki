@@ -5,7 +5,7 @@ La logique d'application d'un composant (ce qu'elle fait pour prendre en charge 
 * Chaque component a son propre cycle de vie.
 * Les components communiquent entre eux via les évènements, il n'y a pas d'interactions directes.
 
-**Création component:**
+_**Création component:**_
 
 ng generate component name   
 ou   
@@ -14,7 +14,7 @@ ng g c name
 
 **Structure de tous les Components Angular:**
 
-Exemple: **_test.component.ts_**
+Exemple: test.component.ts
 
 import { Component } from '@angular/core';
 
