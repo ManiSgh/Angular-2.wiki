@@ -16,27 +16,27 @@ _**Structure de tous les Components Angular:**_
 
 Exemple: test.component.ts
 
-`import { Component } from '@angular/core';`
+import { Component } from '@angular/core';`
 
-`@Component({ `
-     `selector: 'app-test',`
-     `templateUrl: './test.component.html',`
-     `styleUrls: ['./test.component.css']`
-`})`
-`export class TestComponent implements ngOnInit {`
-  `constructor() { }`
+@Component({ 
+selector: 'app-test',
+templateUrl: './test.component.html',
+styleUrls: ['./test.component.css']
+})
+export class TestComponent implements ngOnInit {
+constructor() { }
 
-  `ngOnInit() {`
-  `}`
-`}`
+ngOnInit() {
+}
+}
 
 **_Plus de détails:_**
 
-import { Component } from '@angular/core';  => charger la classe « Component » du module @angular/core 
+`import { Component } from '@angular/core';`  => charger la classe « Component » du module @angular/core 
 
-@Component  => un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
+`@Component`  => un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
 
-export Class ... => Une classe qui contrôle l'apparence et le comportement de notre Component. Cette classe est exportée pour pouvoir être utilisée par l'application.
+`export Class ...` => Une classe qui contrôle l'apparence et le comportement de notre Component. Cette classe est exportée pour pouvoir être utilisée par l'application.
 
 
 * Une fois notre component instancié, il ne reste plus qu'à l'utiliser directement dans notre page html (ajouter la balise qui contient le nom du component)
