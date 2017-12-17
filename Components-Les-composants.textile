@@ -1,2 +1,0 @@
-Un **composant** contrôle un patch d'écran appelé une vue.
-Vous définissez la logique d'application d'un composant (ce qu'elle fait pour prendre en charge la vue) dans une classe. La classe interagit avec la vue via une API de propriétés et de méthodes.
