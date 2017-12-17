@@ -7,9 +7,9 @@ La logique d'application d'un composant (ce qu'elle fait pour prendre en charge 
 
 _**Création component:**_
 
-`ng generate component <name>  `
-`ou   `
-`ng g c <name> `
+ng generate component name
+bien
+ng g c name
 
 
 _**Structure de tous les Components Angular:**_
@@ -32,11 +32,11 @@ ngOnInit() {
 
 **_Plus de détails:_**
 
-`import { Component } from '@angular/core';`  => charger la classe « Component » du module @angular/core 
+import { Component } from '@angular/core'; => charger la classe « Component » du module @angular/core 
 
-`@Component`  => un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
+@Component  => un décorateur qui permet rajouter du comportement à une classe et ses membres, il ajoute un ensemble de propriétés à class (appComponent)
 
-`export Class ...` => Une classe qui contrôle l'apparence et le comportement de notre Component. Cette classe est exportée pour pouvoir être utilisée par l'application.
+export Class ... => Une classe qui contrôle l'apparence et le comportement de notre Component. Cette classe est exportée pour pouvoir être utilisée par l'application.
 
 
 * Une fois notre component instancié, il ne reste plus qu'à l'utiliser directement dans notre page html (ajouter la balise qui contient le nom du component)
@@ -48,13 +48,13 @@ Projection Contenu (ngContent):
 
 parent-component.html
 
-`<parent-component>`
-    `<p>contenu html</p>`
-`</parent-component>`
+<parent-component>
+    <p>contenu html</p>
+</parent-component>
 
 child-component.html
 
-`<div class="container">`
-    `<ng-content></ng-content>`
-`</div>`
+<div class="container">
+    <ng-content></ng-content>
+</div>
 
