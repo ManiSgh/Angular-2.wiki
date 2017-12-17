@@ -9,7 +9,7 @@ La logique d'application d'un composant (ce qu'elle fait pour prendre en charge 
 
 Exemple: **_app.component.ts_**
 
-import { Component } from '@angular/core';  //charger la classe « Component » du module @angular/core 
+import { Component } from '@angular/core';
 
 @Component({ 
      selector: 'app-test',
