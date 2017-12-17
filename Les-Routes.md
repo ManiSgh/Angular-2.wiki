@@ -9,7 +9,7 @@ app.module.ts
   `{ path: 'dashboard', component: DashboardComponent },`<br>
   `{ path: 'login', component: LoginComponent },`<br>
   `{ path: 'inscription', component: InscriptionComponent },`<br>
-  `{ path: 'hotels/:id', component: HotelsComponent },`<br>
+  `{ path: 'hotels', component: HotelsComponent },`<br>
   `{ path: 'reservations', component: ReservationsComponent},`<br>
  `];`<br>
 
