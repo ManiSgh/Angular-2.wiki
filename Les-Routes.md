@@ -30,6 +30,6 @@ _**component.html**_<br>
         `<li routerLinkActive="active"><a [routerLink]='["hotels"]'>Hotels</a></li>`<br>
 `</ul>`<br>
 
-component.html(principal) <br>
+_**component.html(principal)**_ <br>
 
 `<router-outlet></router-outlet>`<br>
