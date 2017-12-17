@@ -22,9 +22,17 @@ HEROES = [
 
 * *ngSwitch:
 
-`<div [ngSwitch]="value">`<br>
-  `<p *ngSwitchCase="5">Value equal 5</p>`<br>
-  `<p *ngSwitchCase="10">Value equal 10</p>`<br>
-  `<p *ngSwitchCase="15">Value equal 15</p>`<br>
-  `<p *ngSwitchDefault>Default value</p>`<br>
-`</div>`
+**NgSwitch** est une directive liée à une expression. NgSwitch est utilisé pour afficher un arbre d'éléments à partir d'un ensemble de nombreux arbres d'éléments en fonction de certaines conditions. Il utilise trois mots clés comme suit:
+
+**ngSwitch**: Nous lions une expression qui renvoie la valeur du commutateur. Il utilise la liaison de propriété.
+
+**ngSwitchCase:** Définit l'élément pour la valeur correspondante. Nous devons le préfixer avec un astérisque (*).
+
+**ngSwitchDefault:** Définit l'élément par défaut lorsqu'il n'y a pas de correspondance. Nous devons le préfixer avec un astérisque (*).
+
+`<ul [ngSwitch]="person">`<br>
+  `<li *ngSwitchCase="'Mohan'">Hello Mohan</li>`<br>
+  `<li *ngSwitchCase="'Sohan'">Hello Sohan</li>`<br>
+  `<li *ngSwitchCase="'Vijay'">Hello Vijay</li>`<br>
+  `<li *ngSwitchDefault>Bye Bye</li>`<br>
+`</ul>`<br>
