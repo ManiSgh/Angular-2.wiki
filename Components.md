@@ -7,7 +7,7 @@ Vous définissez la logique d'application d'un composant (ce qu'elle fait pour p
 
 ****structure de tous les Components Angular:****
 
-_app.component.ts_
+Exemple: **_app.component.ts_**
 
 import { Component } from '@angular/core';
 
