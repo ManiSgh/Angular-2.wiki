@@ -42,19 +42,3 @@ export Class ... => Une classe qui contrôle l'apparence et le comportement de n
 * Une fois notre component instancié, il ne reste plus qu'à l'utiliser directement dans notre page html (ajouter la balise qui contient le nom du component)
 
 * Angular a parsé le DOM HTML et a remplacé la balise <app-root> par le contenu du template de notre @Component
-
-
-Projection Contenu (ngContent):
-
-parent-component.html
-
-<parent-component>
-    <p>contenu html</p>
-</parent-component>
-
-child-component.html
-
-<div class="container">
-    <ng-content></ng-content>
-</div>
-
