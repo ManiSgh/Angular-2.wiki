@@ -50,5 +50,21 @@ Ces attribute directives se charge de modifier l'apparence de l'élément porteu
 
 _**Création de notre Directive:**_<br>
 
-**CLI:**
+**CLI:**<br>
 `ng generate directive [name]`
+
+**component.html**<br>
+
+<p Highlight>contenu html</p>
+
+**mydirective.directive.ts**<br>
+
+`import {Directive, Renderer2, ElementRef} from '@angular/core';<br>`
+`@Directive({<br>`
+`selector: '[appHighlight]'<br>`
+`})<br>`
+`export class HighlightDirective {<br>`
+`constructor(el: ElementRef, renderer: Renderer2) {<br>`
+`renderer.setStyle(el.nativeElement, 'color', 'red');<br>`
+`}<br>`
+`}`
