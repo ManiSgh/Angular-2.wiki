@@ -7,7 +7,7 @@ La logique d'application d'un composant (ce qu'elle fait pour prendre en charge 
 
 **Structure de tous les Components Angular:**
 
-Exemple: **_app.component.ts_**
+Exemple: **_test.component.ts_**
 
 import { Component } from '@angular/core';
 
