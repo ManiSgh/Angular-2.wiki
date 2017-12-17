@@ -26,9 +26,9 @@ HEROES = [<br>
 
 **ngSwitch**: Nous lions une expression qui renvoie la valeur du commutateur. Il utilise la liaison de propriété.
 
-**ngSwitchCase:** Définit l'élément pour la valeur correspondante. Nous devons le préfixer avec un astérisque (*).
+**ngSwitchCase:** Définit l'élément pour la valeur correspondante.
 
-**ngSwitchDefault:** Définit l'élément par défaut lorsqu'il n'y a pas de correspondance. Nous devons le préfixer avec un astérisque (*).
+**ngSwitchDefault:** Définit l'élément par défaut lorsqu'il n'y a pas de correspondance.
 
 `<ul [ngSwitch]="person">`<br>
   `<li *ngSwitchCase="'Mohan'">Hello Mohan</li>`<br>
