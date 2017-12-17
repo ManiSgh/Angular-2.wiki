@@ -1,6 +1,6 @@
 _**Routage de base:**_<br>
 
-app.module.ts
+_**app.module.ts**_<br>
 
 `import { RouterModule, Routes } from '@angular/router';`<br>
 
@@ -22,3 +22,15 @@ app.module.ts
       `)`<br>
 `]`<br>
 `})`<br>
+
+_**component.html**_<br>
+
+`<ul class="nav navbar-nav">`<br>
+        `<li routerLinkActive="active"><a [routerLink]='["dashboard"]'>Dashboard</a></li>`<br>
+        `<li routerLinkActive="active"><a [routerLink]='["hotels",1]'>Hotels</a></li>`<br>
+        `<li routerLinkActive="active"><a [routerLink]='["reservations"]'>Reservations</a></li>`<br>
+      `</ul>`
+      `<ul class="nav navbar-nav navbar-right">`<br>
+        `<li routerLinkActive="active"><a [routerLink]='["inscription"]'>Inscription<span class="sr-only">(current)</span></a></li>`<br>
+        `<li routerLinkActive="active"><a [routerLink]='["login"]'>Login</a></li>`<br>
+      `</ul>`<br>
