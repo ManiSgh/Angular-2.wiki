@@ -78,6 +78,6 @@ _**Création de notre Directive:**_<br>
     `MydirectiveDirective`<br>
   `]`<br>
 
-**Détails:**
-Dans le constructeur de la classe, nous utilisons deux DOM pour suivre l'élément hôte et lui rendre un style en réglant display:none*
-ElementRef est injecté dans le constructeur par Angular afin de récupérer l'élement du DOM dans notre classe. Grace à cette injection, il est possible de modifier le style de l'élement grace à Renderer2.
+**Détails:**<br>
+Dans le constructeur de la classe, nous utilisons deux DOM pour suivre l'élément hôte et lui rendre un style en réglant display:none <br>
+**_ElementRef_** est injecté dans le constructeur par Angular afin de récupérer l'élement du DOM dans notre classe. Grace à cette injection, il est possible de modifier le style de l'élement grace à **_Renderer2_**.
