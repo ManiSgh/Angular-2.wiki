@@ -47,3 +47,8 @@ Ces attribute directives se charge de modifier l'apparence de l'élément porteu
 **ngClass**: ajoute une class au code html
 
 `<p [ngClass]="{ card: true, dark: false, flat: flat }">`
+
+_**Création de notre Directive:**_<br>
+
+**CLI:**
+`ng generate directive [name]`
