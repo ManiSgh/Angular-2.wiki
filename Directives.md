@@ -55,7 +55,7 @@ _**Création de notre Directive:**_<br>
 
 **component.html**<br>
 
-<p Highlight>contenu html</p>
+`<p Highlight>contenu html</p>`<br>
 
 **mydirective.directive.ts**<br>
 
