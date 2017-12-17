@@ -1,3 +1,3 @@
 Google nous propose cet outil pour builder un projets, faire des tests e2e...
 
-**Installation CLI:** npm install -g @angular/cli
+**Installation CLI:**   npm install -g @angular/cli
