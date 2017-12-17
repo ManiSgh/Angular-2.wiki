@@ -12,12 +12,15 @@ Exemple: **_app.component.ts_**
 import { Component } from '@angular/core';  //charger la classe « Component » du module @angular/core 
 
 @Component({ 
-     selector: 'app-root',
-     templateUrl: './app.component.html',
-     styleUrls: ['./app.component.css']
+     selector: 'app-test',
+     templateUrl: './test.component.html',
+     styleUrls: ['./test.component.css']
 })
-export class AppComponent {
-     title = 'app';
+export class TestComponent implements ngOnInit {
+  constructor() { }
+
+  ngOnInit() {
+  }
 }
 
 **_Plus de détails:_**
