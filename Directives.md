@@ -1,0 +1,1 @@
+Une directive est une classe à laquelle on applique le décorateur @Directive
