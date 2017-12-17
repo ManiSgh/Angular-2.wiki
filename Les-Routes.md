@@ -33,3 +33,36 @@ _**component.html**_<br>
 _**component.html(principal)**_ <br>
 
 `<router-outlet></router-outlet>`<br>
+
+_**Routes paramétrées:**_
+
+_**app.module.ts**_<br>
+
+`import { RouterModule, Routes } from '@angular/router';`<br>
+
+`const appRoutes: Routes = [`<br>
+`...`<br>
+  `{ path: 'hotels/:id/:nom', component: HotelsComponent },`<br>
+`...`<br>
+ `];`<br>
+
+_**component.html**_<br>
+
+`<li routerLinkActive="active"><a [routerLink]='["hotels",1]'>Hotels</a></li>`
+
+_**component.ts:**_  En utilisant les données d'une API<br>
+
+`import { Component, OnInit } from '@angular/core';`<br>
+`import { Router, ActivatedRoute, ParamMap } from "@angular/router";`<br>
+
+`export class HotelsComponent implements OnInit {<br>
+`id : string;`<br>
+`hotel : any = [];`<br>
+  `constructor(private route: ActivatedRoute, private getHotelById : DashboardServiceService) { }`<br>
+
+  `ngOnInit() {` 
+    `this.route.params.subscribe( params => this.id = params['id']);`
+    `this.getHotelById.getPost(this.id).subscribe(data=>this.hotel=data);`
+  `}`<br>
+
+`}`<br>
