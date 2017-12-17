@@ -55,14 +55,14 @@ _**component.ts:**_  En utilisant les données d'une API<br>
 `import { Component, OnInit } from '@angular/core';`<br>
 `import { Router, ActivatedRoute, ParamMap } from "@angular/router";`<br>
 
-`export class HotelsComponent implements OnInit {<br>
-`id : string;`<br>
-`hotel : any = [];`<br>
-  `constructor(private route: ActivatedRoute, private getHotelById : DashboardServiceService) { }`<br>
+`export class HotelsComponent implements OnInit {
+`id : string;`
+`hotel : any = [];`
+  `constructor(private route: ActivatedRoute, private getHotelById : DashboardServiceService) { }`
 
   `ngOnInit() {` 
     `this.route.params.subscribe( params => this.id = params['id']);`
     `this.getHotelById.getPost(this.id).subscribe(data=>this.hotel=data);`
-  `}`<br>
+  `}`
 
-`}`<br>
+`}`
