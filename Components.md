@@ -7,28 +7,28 @@ La logique d'application d'un composant (ce qu'elle fait pour prendre en charge 
 
 _**Création component:**_
 
-ng generate component name   
-ou   
-ng g c name 
+`ng generate component <name>  `
+`ou   `
+`ng g c <name> `
 
 
 _**Structure de tous les Components Angular:**_
 
 Exemple: test.component.ts
 
-import { Component } from '@angular/core';
+`import { Component } from '@angular/core';`
 
-@Component({ 
-     selector: 'app-test',
-     templateUrl: './test.component.html',
-     styleUrls: ['./test.component.css']
-})
-export class TestComponent implements ngOnInit {
-  constructor() { }
+`@Component({ `
+     `selector: 'app-test',`
+     `templateUrl: './test.component.html',`
+     `styleUrls: ['./test.component.css']`
+`})`
+`export class TestComponent implements ngOnInit {`
+  `constructor() { }`
 
-  ngOnInit() {
-  }
-}
+  `ngOnInit() {`
+  `}`
+`}`
 
 **_Plus de détails:_**
 
