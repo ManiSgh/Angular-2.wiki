@@ -28,4 +28,8 @@ _**component.html**_<br>
 `<ul class="nav navbar-nav">`<br>
         `<li routerLinkActive="active"><a [routerLink]='["dashboard"]'>Dashboard</a></li>`<br>
         `<li routerLinkActive="active"><a [routerLink]='["hotels"]'>Hotels</a></li>`<br>
-      `</ul>`<br>
+`</ul>`<br>
+
+component.html(principal) <br>
+
+`<router-outlet></router-outlet>`<br>
