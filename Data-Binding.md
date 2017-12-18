@@ -44,3 +44,5 @@ il existe 3 types de property binding:
 + Directive property binding: la liaison d'une propriété de composant ou d'une expression angular est liée à une directive angular comme ngClass et ngStyle
 
 _**Event Binding:**_ ( ) Ce mécanisme permet d'exécuter une fonction portée par un Component suite à un évènement émis par un élément du DOM. exemple: <button (onClick)="confirmer()"></button>
+
+_**Two-way Data Binding:**_ [( )] C'est une combinaison du Property Binding et du Event Binding sous une unique annotation en utilisant la directive ngModel. Dans ce cas là, le component se charge d'impacter le DOM en cas de changement du modèle ET le DOM avertit le Component d'un changement via l'émission d'un évènement.
