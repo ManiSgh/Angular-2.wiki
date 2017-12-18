@@ -37,3 +37,4 @@ _**news.component.html**_
    `{{primeMinister.name.fname}} {{primeMinister.name.lname}} visited {{city}}.`<br>
 `</p>` <br> 
 
+_**Property Binding:**_ [] Ce mécanisme permet de valoriser une propriété d'un composant ou d'une directive à partir du modèle, si un changement est intervenu sur une valeur de ce dernier.
