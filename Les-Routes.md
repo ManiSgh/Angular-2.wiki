@@ -56,8 +56,8 @@ _**component.ts:**_  En utilisant les données d'une API<br>
 `import { Router, ActivatedRoute, ParamMap } from "@angular/router";`<br>
 
 `export class HotelsComponent implements OnInit {`<br>
-&nbsp;&nbsp;`id : string;`<br>
-&nbsp;&nbsp;`hotel : any = [];`<br>
+&nbsp;&nbsp;&nbsp;`id : string;`<br>
+&nbsp;&nbsp;&nbsp;`hotel : any = [];`<br>
  &nbsp;&nbsp;&nbsp; `constructor(private route: ActivatedRoute,` <br>
  &nbsp;&nbsp;&nbsp; `private getHotelById : DashboardServiceService) { }`<br>
 
