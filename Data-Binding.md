@@ -4,5 +4,37 @@
 
 Angular prend en charge la liaison de données(binding), un mécanisme permettant de coordonner des parties d'un modèle(template html) avec des parties d'un composant. Ajoutez un balisage de liaison au modèle HTML pour indiquer à Angular comment connecter les deux côtés.
 
-Il existe f formes de Data Binding:
-* **Interpolation:** Ce mécanisme permet de modifier le DOM à partir du modèle, si un changement est intervenu sur une valeur de ce dernier
+Il existe 4 formes de Data Binding:
+* **Interpolation: {{ }}** Ce mécanisme permet de modifier le DOM à partir du modèle, si un changement est intervenu sur une valeur de ce dernier
+
+exemple: 
+
+_**news.component.ts**_
+
+`import { Component } from '@angular/core';`<br>
+`@Component({`<br>
+    `selector: 'news-app',`<br>
+    `templateUrl: 'app/news.component.html',`<br>
+    `styleUrls: ['app/news.component.css']`<br>
+`})`<br>
+`export class NewsComponent { `<br>
+  `title = 'Latest News';`<br>
+  `city = 'Varanasi';`<br>
+  `primeMinister = {`<br>
+    `name: {`<br>
+	    `fname : 'Narendra',`<br>
+            `lname : 'Modi'`<br>
+	`},`<br>
+	`gender : 'M'`<br>
+  `} `<br>
+`}` <br>
+
+_**news.component.html**_
+
+`<h1> {{title}} </h1>`<br>
+`<p> `<br>
+   `The Prime Minister {{primeMinister.gender == 'M'? 'Mr.' : 'Ms.'}}  `<br>
+   
+   `{{primeMinister.name.fname}} {{primeMinister.name.lname}} visited {{city}}.`<br>
+`</p>` <br> 
+
