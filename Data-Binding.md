@@ -38,3 +38,7 @@ _**news.component.html**_
 `</p>` <br> 
 
 _**Property Binding:**_ [] Ce mécanisme permet de valoriser une propriété d'un composant ou d'une directive à partir du modèle, si un changement est intervenu sur une valeur de ce dernier.
+il existe 3 types de property binding:
++ Component property binding
++ Element property binding
++ Directive property binding
