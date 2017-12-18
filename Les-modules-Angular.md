@@ -1,0 +1,1 @@
+un module Angular regroupe un ensemble de composants Angular dans une même unité logique. Cela peut sembler être un peu déroutant au début, mais il faut comprendre que ces modules sont liés à vos propres souhaits de découpage applicatif.
