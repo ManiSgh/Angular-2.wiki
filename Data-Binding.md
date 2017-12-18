@@ -33,8 +33,7 @@ _**news.component.html**_
 
 `<h1> {{title}} </h1>`<br>
 `<p> `<br>
-   `The Prime Minister {{primeMinister.gender == 'M'? 'Mr.' : 'Ms.'}}  `<br>
-   
+   `The Prime Minister {{primeMinister.gender == 'M'? 'Mr.' : 'Ms.'}}  `<br>   
    `{{primeMinister.name.fname}} {{primeMinister.name.lname}} visited {{city}}.`<br>
 `</p>` <br> 
 
