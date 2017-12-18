@@ -1,9 +1,6 @@
-**Binding** signifie simplement que vous transférez des données de la classe de composant et que vous
-définissez la valeur d'un élément donné dans la vue. Le Binding est “one way”, en ce sens que les
-données sont transférées du composant vers la classe.
+**Binding/Transfèrt de données:** synchroniser le template et le Component
 
-L'avantage de Binding c’est qu'il vous permet de contrôler les valeurs de propriétés d'élément du
-composant et de les modifier chaque fois que cela s'avère nécessaire.
+Angular prend en charge la liaison de données, un mécanisme permettant de coordonner des parties d'un modèle(template html) avec des parties d'un composant. Ajoutez un balisage de liaison au modèle HTML pour indiquer à Angular comment connecter les deux côtés.
 
 Il existe 3 façons de définir une liaison de propriété en Angular:
 
