@@ -19,7 +19,7 @@ _**app.module.ts**_<br>
 &nbsp;&nbsp;&nbsp;`RouterModule.forRoot(`<br>
    &nbsp;&nbsp;&nbsp;&nbsp;   `appRoutes,`<br>
    &nbsp;&nbsp;&nbsp;&nbsp;   `{ enableTracing: true }`<br>
-      &nbsp;&nbsp;&nbsp;`)`<br>
+   &nbsp;&nbsp;&nbsp;`)`<br>
 &nbsp;&nbsp;&nbsp;`]`<br>
 `})`<br>
 
