@@ -13,28 +13,28 @@ _**news.component.ts**_
 
 `import { Component } from '@angular/core';`<br>
 `@Component({`<br>
-    `selector: 'news-app',`<br>
-    `templateUrl: 'app/news.component.html',`<br>
-    `styleUrls: ['app/news.component.css']`<br>
+    &nbsp;`selector: 'news-app',`<br>
+    &nbsp;`templateUrl: 'app/news.component.html',`<br>
+    &nbsp;`styleUrls: ['app/news.component.css']`<br>
 `})`<br>
 `export class NewsComponent { `<br>
-  `title = 'Latest News';`<br>
-  `city = 'Varanasi';`<br>
-  `primeMinister = {`<br>
-    `name: {`<br>
-	    `fname : 'Narendra',`<br>
-            `lname : 'Modi'`<br>
-	`},`<br>
-	`gender : 'M'`<br>
-  `} `<br>
+  &nbsp;`title = 'Latest News';`<br>
+  &nbsp;`city = 'Varanasi';`<br>
+  &nbsp;`primeMinister = {`<br>
+    &nbsp;`name: {`<br>
+	   &nbsp; `fname : 'Narendra',`<br>
+           &nbsp; `lname : 'Modi'`<br>
+	&nbsp;`},`<br>
+	&nbsp;`gender : 'M'`<br>
+  &nbsp;`} `<br>
 `}` <br>
 
 _**news.component.html**_
 
 `<h1> {{title}} </h1>`<br>
 `<p> `<br>
-   `The Prime Minister {{primeMinister.gender == 'M'? 'Mr.' : 'Ms.'}}  `<br>   
-   `{{primeMinister.name.fname}} {{primeMinister.name.lname}} visited {{city}}.`<br>
+  &nbsp;&nbsp; `The Prime Minister {{primeMinister.gender == 'M'? 'Mr.' : 'Ms.'}}  `<br>   
+  &nbsp;&nbsp; `{{primeMinister.name.fname}} {{primeMinister.name.lname}} visited {{city}}.`<br>
 `</p>` <br> 
 
 _**Property Binding:**_ [ ] Ce mécanisme permet de valoriser une propriété d'un composant ou d'une directive à partir du modèle, si un changement est intervenu sur une valeur de ce dernier.
