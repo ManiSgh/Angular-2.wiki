@@ -5,29 +5,29 @@ _**app.module.ts**_<br>
 `import { RouterModule, Routes } from '@angular/router';`<br>
 
 `const appRoutes: Routes = [`<br>
-  `{ path: '', redirectTo: 'dashboard' , pathMatch: 'full'},//index page first page lors de lancemment de site`<br>
-  `{ path: 'dashboard', component: DashboardComponent },`<br>
-  `{ path: 'login', component: LoginComponent },`<br>
-  `{ path: 'inscription', component: InscriptionComponent },`<br>
-  `{ path: 'hotels', component: HotelsComponent },`<br>
-  `{ path: 'reservations', component: ReservationsComponent},`<br>
+  &nbsp;&nbsp;`{ path: '', redirectTo: 'dashboard' , pathMatch: 'full'},//index page first page lors de lancemment de site`<br>
+  &nbsp;&nbsp;`{ path: 'dashboard', component: DashboardComponent },`<br>
+  &nbsp;&nbsp;`{ path: 'login', component: LoginComponent },`<br>
+  &nbsp;&nbsp;`{ path: 'inscription', component: InscriptionComponent },`<br>
+  &nbsp;&nbsp;`{ path: 'hotels', component: HotelsComponent },`<br>
+  &nbsp;&nbsp;`{ path: 'reservations', component: ReservationsComponent},`<br>
  `];`<br>
 
 
 `@ngModel({`<br>
-`imports[`<br>
-`RouterModule.forRoot(`<br>
-      `appRoutes,`<br>
-      `{ enableTracing: true }`<br>
-      `)`<br>
-`]`<br>
+&nbsp;&nbsp;`imports[`<br>
+&nbsp;&nbsp;&nbsp;`RouterModule.forRoot(`<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;   `appRoutes,`<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;   `{ enableTracing: true }`<br>
+      &nbsp;&nbsp;&nbsp;`)`<br>
+&nbsp;&nbsp;&nbsp;`]`<br>
 `})`<br>
 
 _**component.html**_<br>
 
 `<ul class="nav navbar-nav">`<br>
-        `<li routerLinkActive="active"><a [routerLink]='["dashboard"]'>Dashboard</a></li>`<br>
-        `<li routerLinkActive="active"><a [routerLink]='["hotels"]'>Hotels</a></li>`<br>
+       &nbsp;&nbsp; `<li routerLinkActive="active"><a [routerLink]='["dashboard"]'>Dashboard</a></li>`<br>
+       &nbsp;&nbsp; `<li routerLinkActive="active"><a [routerLink]='["hotels"]'>Hotels</a></li>`<br>
 `</ul>`<br>
 
 _**component.html(principal)**_ <br>
@@ -41,10 +41,10 @@ _**app.module.ts**_<br>
 `import { RouterModule, Routes } from '@angular/router';`<br>
 
 `const appRoutes: Routes = [`<br>
-`...`<br>
-  `{ path: 'hotels/:id/:nom', component: HotelsComponent },`<br>
-`...`<br>
- `];`<br>
+&nbsp;&nbsp;&nbsp;`...`<br>
+ &nbsp;&nbsp;&nbsp; `{ path: 'hotels/:id/:nom', component: HotelsComponent },`<br>
+&nbsp;&nbsp;&nbsp;`...`<br>
+&nbsp;&nbsp;&nbsp; `];`<br>
 
 _**component.html**_<br>
 
@@ -56,14 +56,14 @@ _**component.ts:**_  En utilisant les données d'une API<br>
 `import { Router, ActivatedRoute, ParamMap } from "@angular/router";`<br>
 
 `export class HotelsComponent implements OnInit {`<br>
-`id : string;`<br>
-`hotel : any = [];`<br>
-  `constructor(private route: ActivatedRoute,` <br>
-  `private getHotelById : DashboardServiceService) { }`<br>
+&nbsp;&nbsp;`id : string;`<br>
+&nbsp;&nbsp;`hotel : any = [];`<br>
+ &nbsp;&nbsp;&nbsp; `constructor(private route: ActivatedRoute,` <br>
+ &nbsp;&nbsp;&nbsp; `private getHotelById : DashboardServiceService) { }`<br>
 
-  `ngOnInit() {` <br>
-    `this.route.params.subscribe( params => this.id = params['id']);`<br>
-    `this.getHotelById.getPost(this.id).subscribe(data=>this.hotel=data);`<br>
-  `}`<br>
+  &nbsp;&nbsp;&nbsp;`ngOnInit() {` <br>
+   &nbsp;&nbsp;&nbsp;&nbsp; `this.route.params.subscribe( params => this.id = params['id']);`<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;`this.getHotelById.getPost(this.id).subscribe(data=>this.hotel=data);`<br>
+  &nbsp;&nbsp;&nbsp;`}`<br>
 
 `}`<br>
