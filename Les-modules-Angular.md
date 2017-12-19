@@ -1,1 +1,3 @@
-un module Angular regroupe un ensemble de composants Angular dans une même unité logique. Cela peut sembler être un peu déroutant au début, mais il faut comprendre que ces modules sont liés à vos propres souhaits de découpage applicatif.
+Les applications Angular se doivent d'être modulaires, et pour se faire, Angular utilise son propre système de modularité appelé **NgModule**. `import { NgModule } from '@angular/core';`<br>
+
+Une application Angular possède au moins un module, le root module, nommé par convention **AppModule**(app.module.ts). Mais bien souvent, elle possède plusieurs modules s'attachant, chacun, à proposer  une fonctionnalité métier, une capacité technique, ou tout ce qui peut rendre votre code clair et modulaire.
