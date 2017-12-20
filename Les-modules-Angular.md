@@ -6,7 +6,7 @@ _**Le décorateur @NgModule:**_
 
  Un module Angular se matérialise par une classe portant le décorateur @NgModule. Tout comme le decorator @Component, @NgModule est une fonction qui modifie une classe JavaScript pour y ajouter des méta-données. Ces dernières permettent à Angular de connaitre le rôle de la classe et d'alimenter un certain nombre de propriétés. @NgModule prend en paramètre un unique objet possédant diverses propriétés dont les principales sont :
 
-declarations: Dans cette propriété, vous devez y déclarer les classes de vue de votre module. Par classes de vue, il faut comprendre components, directives et pipes.
+* declarations: Dans cette propriété, vous devez y déclarer les classes de vue de votre module. Par classes de vue, il faut comprendre components, directives et pipes.
 
 * exports: Cette propriété permet de déclarer le sous-ensemble de déclaration qui sera visible par les autres modules.
 
