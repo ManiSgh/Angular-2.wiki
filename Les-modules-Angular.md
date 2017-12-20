@@ -16,4 +16,8 @@ _**Le décorateur @NgModule:**_
 
 * bootstrap: Définit le root component qui contiendra l'ensemble des autres components. Seul le root module peut déclarer cette propriété.
 
+Noté Bien:
+    « declarations » pour les choses que vous utilisez dans vos templates : principalement les composants (~ vues : les classes qui affichent les données), mais aussi des directives et les filtres (pipes) ;
+    « providers » pour les services (~ modèles : les classes récupérant et traitant les données).
+
 Angular CLI crée automatiquement le NgModule, mais la première chose qu’il faut faire dans Angular est de charger le NgModule racine.Un NgModule sert à enregistrer tout ce que vous créez dans Angular
