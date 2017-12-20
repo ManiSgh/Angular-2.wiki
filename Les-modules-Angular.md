@@ -15,3 +15,5 @@ _**Le décorateur @NgModule:**_
 * providers: Dans cette propriété, vous devez déclarer les services que vous allez créer dans le cadre de ce module. Ces services contribueront à alimenter la collection globlale des services accessibles par tous les composants de l'application.
 
 * bootstrap: Définit le root component qui contiendra l'ensemble des autres components. Seul le root module peut déclarer cette propriété.
+
+Angular CLI crée automatiquement le NgModule, mais la première chose qu’il faut faire dans Angular est de charger le NgModule racine.Un NgModule sert à enregistrer tout ce que vous créez dans Angular
