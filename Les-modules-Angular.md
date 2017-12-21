@@ -20,4 +20,8 @@ Noté Bien:<br>
  « declarations » pour les choses que vous utilisez dans vos templates : principalement les composants (~ vues : les classes qui affichent les données), mais aussi des directives et les filtres (pipes) ;<br>
 « providers » pour les services (~ modèles : les classes récupérant et traitant les données).
 
-Angular CLI crée automatiquement le NgModule, mais la première chose qu’il faut faire dans Angular est de charger le NgModule racine.Un NgModule sert à enregistrer tout ce que vous créez dans Angular
+Angular CLI crée automatiquement le NgModule, mais la première chose qu’il faut faire dans Angular est de charger le NgModule racine.Un NgModule sert à enregistrer tout ce que vous créez dans Angular.
+
+Noté Bien:
+
+Chaque application qui s'exécute dans un navigateur a besoin de BrowserModule à partir de @ angular / platform-browser. Ainsi, chaque application de ce type inclut BrowserModule dans le tableau imports de sa racine AppModule.
