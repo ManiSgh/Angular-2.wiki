@@ -1,3 +1,5 @@
+Le compilateur Angular compile l'application dans le navigateur, puis lance l'application
+
 **// The browser platform with a compiler**<br>
 `import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';`<br>
 
