@@ -25,3 +25,7 @@ Angular CLI crée automatiquement le NgModule, mais la première chose qu’il f
 Noté Bien:
 
 Chaque application qui s'exécute dans un navigateur a besoin de BrowserModule à partir de @ angular / platform-browser. Ainsi, chaque application de ce type inclut BrowserModule dans le tableau imports de sa racine AppModule.
+
+Les modules sont un excellent moyen d'organiser une application et de l'étendre avec les capacités des bibliothèques externes.
+
+De nombreuses bibliothèques Angular sont des modules (tels que FormsModule, HttpModule et RouterModule). De nombreuses bibliothèques tierces sont disponibles en tant que NgModules (telles que Material Design, Ionic, AngularFire2).
